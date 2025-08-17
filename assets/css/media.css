@@ -1,0 +1,41 @@
+/*===== min =====*/
+@media(min-width:768px) {}
+
+@media(min-width:992px) {}
+
+@media(min-width:1025px) {}
+
+@media(min-width:1280px) {}
+
+@media(min-width:1361px) {}
+
+/*===== min =====*/
+
+/*===== max =====*/
+@media(max-width:1360px) {}
+
+@media(max-width:1279px) {
+  .btn {
+    font-size: 22px;
+    line-height: 1;
+    padding: 16px 65px;
+  }
+}
+
+@media(max-width:1024px) {}
+
+@media(max-width:991px) {
+  .btn {
+    font-size: 20px;
+    padding: 16px 55px;
+  }
+}
+
+@media(max-width:767px) {
+  .btn {
+    font-size: 18px;
+    padding: 15px 50px;
+  }
+}
+
+/*===== max =====*/
